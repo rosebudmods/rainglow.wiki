@@ -47,7 +47,7 @@ In your `/custom_modes/` folder, create a `.json` file. This can be named anythi
 To break down this file, we have three properties:
 - `id`: the name of your mode. This can only contain lowercase letters and underscores. Examples: `lesbian_pride`, `monochrome`, `rainbow`.
 - `textColour`: the colour of the text for your mode. This will be shown in the config screen. It is in a hex code format. You can get a hex code for any colour from a site like [tslat's colour picker](http://tslat.net/minitools/colourpicker/index.html).
-- `colourIds`: an array of colours that will be included in your mode. These are in the format of colour ids, which denote colours built into the mod. A full list of available colours can be found here: // TODO LINK COLOUR DOCS  
+- `colourIds`: an array of colours that will be included in your mode. These are in the format of colour ids, which denote colours built into the mod. A full list of available colours can be found [here](https://github.com/ix0rai/rainglow/wiki/creating-custom-modes#available-colours).
 
 Finally, you need to add translations for your mode. This has to be done through a resource pack, which is defined on the client. If you're implementing a custom mode on your server, this will have to be sent to the client when they log in. Documentation on this can be found [here](https://minecraft.fandom.com/wiki/Tutorials/Creating_a_resource_pack#Server_resource_packs).  
 
