@@ -61,7 +61,7 @@ In your resource pack, you must have a structure like this:
 - pack.png // the icon for your pack
 ```
   
-Inside `en-us.json`, or whichever language you've named it, you must put content like this:
+Inside `en-us.json` (or a different filename if you're using a different language) you must put content like this:
 ```json
 {
   "rainglow.mode.sunset": "Sunset"
