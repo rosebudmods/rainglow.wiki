@@ -1,7 +1,5 @@
 ### welcome
-welcome to the rainglow wiki!
-
-this wiki documents how to make custom data-driven modes to build onto rainglow.
+welcome to the rainglow wiki! This wiki provides documentation on all of rainglow's core features.
 
 ### pages
 - [how to create a new mode through json](https://github.com/ix0rai/rainglow/wiki/creating-custom-modes)
