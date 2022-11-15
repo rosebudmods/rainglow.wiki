@@ -12,7 +12,7 @@ rainglow's available colours are:
 - `red`
 - `blue`
 
-### default modes:
+### default modes
 |mode id|colours|
 |---|---|
 |`all_colours`|everything listed in the "available colours" section|
