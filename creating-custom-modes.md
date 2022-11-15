@@ -73,19 +73,3 @@ Finally, place your datapack and resource pack inside minecraft's `datapacks` an
 
 With that: You're done!  
 You have now created a custom mode, and it can be selected in game and used.
-
-### documentation
-
-#### available colours
-rainglow's available colours are:
-- `yellow`
-- `orange`
-- `pink`
-- `indigo`
-- `purple`
-- `white`
-- `gray`
-- `black`
-- `green`
-- `red`
-- `blue`
