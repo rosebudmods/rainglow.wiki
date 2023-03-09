@@ -1,3 +1,7 @@
+### general information
+- The rainglow configuration is stored in `[your_instance_folder (usually .minecraft)/[your_config_directory (usually config)]/rainglow.toml`.
+If you have not edited anything this means it is in `.minecraft/config/rainglow.toml`.
+
 ### example configuration
 ```toml
 mode = "genderfluid_pride"
