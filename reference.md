@@ -1,16 +1,22 @@
 ### available colours
 rainglow's available colours are:
-- `yellow`
+- `black`
+- `blue`
+- `brown`
+- `cyan`
+- `gray`
+- `green`
+- `indigo`
+- `light_blue`
+- `light_gray`
+- `lime`
+- `magenta`
 - `orange`
 - `pink`
-- `indigo`
 - `purple`
-- `white`
-- `gray`
-- `black`
-- `green`
 - `red`
-- `blue`
+- `white`
+- `yellow`
 
 ### default modes
 |mode id|colours|
@@ -27,4 +33,10 @@ rainglow's available colours are:
 |`enby_pride`|`yellow`, `white`, `black`, `purple`|
 |`pan_pride`|`pink`, `yellow`, `blue`|
 |`trans_pride`|`blue`, `white`, `pink`|
+|`gay_pride`|`blue`, `cyan`, `green`, `white`| 
 |`vanilla`|`blue`|
+
+### available entities
+- `glow_squid`
+- `allay`
+- `slime`
