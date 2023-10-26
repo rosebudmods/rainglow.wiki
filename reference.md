@@ -22,7 +22,7 @@ rainglow's available colours are:
 |mode id|colours|
 |---|---|
 |`all_colours`|everything listed in the "available colours" section|
-|`rainbow`|`red`, `orange`, `yellow`, `green`, `blue`, `indigo`, `purple`|
+|`rainbow`|`red`, `orange`, `yellow`, `green`, `lime`, `blue`, `indigo`, `purple`|
 |`aro_pride`|`black`, `gray`, `white`, `green`|
 |`ace_pride`|`black`, `gray`, `white`, `purple`|
 |`bi_pride`|`blue`, `pink`, `purple`|
