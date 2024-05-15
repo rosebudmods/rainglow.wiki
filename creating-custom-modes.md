@@ -56,12 +56,12 @@ In your resource pack, you must have a structure like this:
 - /assets/
 - - /rainglow/ 
 - - - /lang/
-- - - - en-us.json // an english lang file
+- - - - en_us.json // an english lang file
 - pack.mcmeta // metadata for your pack
 - pack.png // the icon for your pack
 ```
   
-Inside `en-us.json` (or a different filename if you're using a different language) you must put content like this:
+Inside `en_us.json` (or a different filename if you're using a different language) you must put content like this:
 ```json
 {
   "rainglow.mode.sunset": "Sunset"
